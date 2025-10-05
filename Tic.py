@@ -7,8 +7,13 @@ import webbrowser
 
 # Setup Groq client
 
+api_key = os.getenv("GROQ_API_KEY")  # searches system environment
+if not api_key:
+    raise ValueError("API key not found in environment!")
+
 client = OpenAI(
-    api_key="your_real_api_key_here",  # or "your_real_api_key_here"
+    # api_key="your_real_api_key_here",  # or "your_real_api_key_here"
+    api_key=api_key,
     base_url="https://api.groq.com/openai/v1"
 )
 
