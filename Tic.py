@@ -82,6 +82,8 @@ def move():
 
 while True :
 
+    for row in game:
+        row.clear()
 
     ###### Print the full board
     print("Final Board:")
